@@ -5,6 +5,40 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.5109118",
+               "52.4558051"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "Entbert (on 2026-11-25 10:48:10 UTC) - Hier ist ein Abbiegeverbot von der Michael-Br\u00fcckner- in die Spreestra\u00dfe eingetragen mit except=destination. Nach Wiki akzeptiert der Schl\u00fcssel except=* allerdings nur Verkehrsmittel als Werte und f\u00fcr die Ausnahme hier m\u00fcsste man mit restriction:conditional...",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5650081"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
+               "13.4465361",
+               "52.4578726"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "p*b (on 2026-11-25 09:42:12 UTC) - Anhand deiner Mapillary Bilder Zufahrts- und Fu\u00dfwege im Quartier eingetragen. Ist aber weder vollst\u00e4ndig noch perfekt, wenn aktuelle Luftbilder vorliegen oder jmd. vor Ort alles aufnimmt, muss noch nachgemappt werden. Es fehlen auch noch die Spielpl\u00e4tze, R...",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5471494"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.3614081",
                "52.4766445"
             ],
@@ -66,23 +100,6 @@ geoJsonResponse({
             "name" : "p*b (on 2026-11-08 09:31:39 UTC) - Sieht immer noch genauso aus wie auf den mapillary Bildern von vor einem Jahr...",
             "urls" : [
                "https://www.openstreetmap.org/note/4547482"
-            ]
-         },
-         "type" : "Feature"
-      },
-      {
-         "geometry" : {
-            "coordinates" : [
-               "13.366971",
-               "52.4457503"
-            ],
-            "type" : "Point"
-         },
-         "properties" : {
-            "cat" : "X",
-            "name" : "p*b (on 2026-10-22 10:34:43 UTC) - Leider auf dem mapillary-Bildern nicht eindeutig erkennbar: Asphalt oder verdichtet?",
-            "urls" : [
-               "https://www.openstreetmap.org/note/5444621"
             ]
          },
          "type" : "Feature"
