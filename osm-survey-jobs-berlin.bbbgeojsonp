@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.4592212",
+               "52.5932979"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "SurlyRider (on 2026-11-30 15:32:53 UTC) - auf aktuellen Bildern von Mapillary steht das Geb\u00e4ude doch aber noch.",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5469027"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.5109118",
                "52.4558051"
             ],
