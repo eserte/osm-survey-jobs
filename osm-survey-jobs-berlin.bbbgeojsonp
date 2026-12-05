@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.3075333",
+               "52.5116635"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "Entbert (on 2026-12-05 01:14:20 UTC) - Existiert diese Verbindung? Auf den Mapillary-Bildern aus dem Oktober sieht es weiterhin so aus, als sei dort der Parkplatz im Weg.",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5664345"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.5367602",
                "52.4928869"
             ],
