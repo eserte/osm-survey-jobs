@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.3224463",
+               "52.6244929"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "eserte (on 2026-12-10 16:58:06 UTC) - Leider bin ich damals nicht die gesamte Schildower Stra\u00dfe abgefahren, wir br\u00e4uchten also frische (Mapillary-)Bilder, um den aktuellen Stand zu kennen.",
+            "urls" : [
+               "https://www.openstreetmap.org/note/4444217"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.3075333",
                "52.5116635"
             ],
