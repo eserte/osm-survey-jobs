@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.1475281",
+               "52.6762553"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "einufo (on 2026-12-12 08:46:06 UTC) - Ah, 120 NEUE Poller! Der gesamte Anger ist \"eingepollert\" - siehe auch Mapillary . .",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5658344"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.3224463",
                "52.6244929"
             ],
