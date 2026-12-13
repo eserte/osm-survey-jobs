@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.5125292",
+               "52.4845476"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "Gnurpsnewoel (on 2026-12-13 19:16:10 UTC) - Danke f\u00fcrs Vorbeifahren :-) Das Mapillarybild erlaubt ja jedenfalls schon ein bisschen Mapping, z.B. des neuen Bahnsteigs.",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5193492"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.1475281",
                "52.6762553"
             ],
