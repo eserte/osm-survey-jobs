@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.3445631",
+               "52.4611305"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "ONEMISSLE (on 2026-12-17 21:15:25 UTC) - Ich habe mit https://www.openstreetmap.org/changeset/193438505 mal einiges zum Parkplatz erfasst und die Zufahrt eingetragen. Auf den mapillary Bildern sehe ich ein Schild, was mir nach Privatparkplatz aussieht. Steht das Schild noch da?",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5582360"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.5125292",
                "52.4845476"
             ],
