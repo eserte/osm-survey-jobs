@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.19634",
+               "52.541272"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "ONEMISSLE (on 2026-12-24 18:14:35 UTC) - Hier ist schon ein Tor eingetragen. Nach Mapillary Bildern von 2025 w\u00e4re das richtig eingetragen. Kann bitte jemand vor Ort nachschauen, ob es da noch so aussieht?",
+            "urls" : [
+               "https://www.openstreetmap.org/note/5691389"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.5357034",
                "52.5393727"
             ],
