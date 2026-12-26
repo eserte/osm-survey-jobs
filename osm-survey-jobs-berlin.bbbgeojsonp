@@ -5,6 +5,23 @@ geoJsonResponse({
       {
          "geometry" : {
             "coordinates" : [
+               "13.4844625",
+               "52.6271989"
+            ],
+            "type" : "Point"
+         },
+         "properties" : {
+            "cat" : "X",
+            "name" : "einufo (on 2026-12-26 11:59:17 UTC) - Es gibt eine Aufnahme, wo an diesem Tor (https://www.openstreetmap.org/node/7816092310) ein THW-Schild zu sehen ist (leider nicht auf mapillary, sondern g . . .)  - hilft dir das weiter? GZS w\u00fcrde ich l\u00f6schen, die sind hier nicht (mehr).",
+            "urls" : [
+               "https://www.openstreetmap.org/note/4022599"
+            ]
+         },
+         "type" : "Feature"
+      },
+      {
+         "geometry" : {
+            "coordinates" : [
                "13.19634",
                "52.541272"
             ],
@@ -15,23 +32,6 @@ geoJsonResponse({
             "name" : "ONEMISSLE (on 2026-12-24 18:14:35 UTC) - Hier ist schon ein Tor eingetragen. Nach Mapillary Bildern von 2025 w\u00e4re das richtig eingetragen. Kann bitte jemand vor Ort nachschauen, ob es da noch so aussieht?",
             "urls" : [
                "https://www.openstreetmap.org/note/5691389"
-            ]
-         },
-         "type" : "Feature"
-      },
-      {
-         "geometry" : {
-            "coordinates" : [
-               "13.5357034",
-               "52.5393727"
-            ],
-            "type" : "Point"
-         },
-         "properties" : {
-            "cat" : "X",
-            "name" : "eserte (on 2026-12-18 15:37:34 UTC) - Laut Verkehrszeichenplan soll hier die Zufahrt zur Georg-Knorr-Stra\u00dfe m\u00f6glich sein. M\u00fcsste vor Ort \u00fcberpr\u00fcft werden, am besten mit (Mapillary-)Fotos.",
-            "urls" : [
-               "https://www.openstreetmap.org/note/5682882"
             ]
          },
          "type" : "Feature"
